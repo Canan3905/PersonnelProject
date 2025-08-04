@@ -1,0 +1,17 @@
+C:\Users\canan\OneDrive\Desktop\PersonelTakipSistemi\ApiServices\bin\Debug\net8.0\ApiServices.deps.json
+C:\Users\canan\OneDrive\Desktop\PersonelTakipSistemi\ApiServices\bin\Debug\net8.0\ApiServices.dll
+C:\Users\canan\OneDrive\Desktop\PersonelTakipSistemi\ApiServices\bin\Debug\net8.0\ApiServices.pdb
+C:\Users\canan\OneDrive\Desktop\PersonelTakipSistemi\ApiServices\bin\Debug\net8.0\Core.dll
+C:\Users\canan\OneDrive\Desktop\PersonelTakipSistemi\ApiServices\bin\Debug\net8.0\Entities.dll
+C:\Users\canan\OneDrive\Desktop\PersonelTakipSistemi\ApiServices\bin\Debug\net8.0\Entities.pdb
+C:\Users\canan\OneDrive\Desktop\PersonelTakipSistemi\ApiServices\bin\Debug\net8.0\Core.pdb
+C:\Users\canan\OneDrive\Desktop\PersonelTakipSistemi\ApiServices\obj\Debug\net8.0\ApiServices.csproj.AssemblyReference.cache
+C:\Users\canan\OneDrive\Desktop\PersonelTakipSistemi\ApiServices\obj\Debug\net8.0\ApiServices.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\canan\OneDrive\Desktop\PersonelTakipSistemi\ApiServices\obj\Debug\net8.0\ApiServices.AssemblyInfoInputs.cache
+C:\Users\canan\OneDrive\Desktop\PersonelTakipSistemi\ApiServices\obj\Debug\net8.0\ApiServices.AssemblyInfo.cs
+C:\Users\canan\OneDrive\Desktop\PersonelTakipSistemi\ApiServices\obj\Debug\net8.0\ApiServices.csproj.CoreCompileInputs.cache
+C:\Users\canan\OneDrive\Desktop\PersonelTakipSistemi\ApiServices\obj\Debug\net8.0\ApiServi.61F1AB41.Up2Date
+C:\Users\canan\OneDrive\Desktop\PersonelTakipSistemi\ApiServices\obj\Debug\net8.0\ApiServices.dll
+C:\Users\canan\OneDrive\Desktop\PersonelTakipSistemi\ApiServices\obj\Debug\net8.0\refint\ApiServices.dll
+C:\Users\canan\OneDrive\Desktop\PersonelTakipSistemi\ApiServices\obj\Debug\net8.0\ApiServices.pdb
+C:\Users\canan\OneDrive\Desktop\PersonelTakipSistemi\ApiServices\obj\Debug\net8.0\ref\ApiServices.dll

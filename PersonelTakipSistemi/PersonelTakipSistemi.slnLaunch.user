@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "WebAPII\\WebAPII.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Personnel_Tracking_System\\Personnel_Tracking_System.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

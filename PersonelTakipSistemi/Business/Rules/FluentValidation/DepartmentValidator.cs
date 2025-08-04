@@ -1,0 +1,23 @@
+﻿using Entities.Concrete;
+using FluentValidation;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Business.ValidationRules.FluentValidation
+{
+    public class DepartmentValidator : AbstractValidator<Department>
+    {
+        public DepartmentValidator()
+        {
+            RuleFor(d => d.DepartmentName).NotEmpty();
+            RuleFor(d => d.DepartmentName).MinimumLength(2);
+            RuleFor(d => d.DepartmentName).Matches("^[a-zA-ZçÇğĞıİöÖşŞüÜ ]+$");
+
+            RuleFor(d => d.BranchId).NotEmpty();
+
+        }
+    }
+}

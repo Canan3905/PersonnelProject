@@ -1,0 +1,129 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4A1B9C-CB72-49B7-B810-8AB661789A8D}|WebAPII\\WebAPII.csproj|c:\\users\\canan\\onedrive\\desktop\\personeltakipsistemi\\webapii\\controllers\\personnelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4A1B9C-CB72-49B7-B810-8AB661789A8D}|WebAPII\\WebAPII.csproj|solutionrelative:webapii\\controllers\\personnelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4A1B9C-CB72-49B7-B810-8AB661789A8D}|WebAPII\\WebAPII.csproj|c:\\users\\canan\\onedrive\\desktop\\personeltakipsistemi\\webapii\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4A1B9C-CB72-49B7-B810-8AB661789A8D}|WebAPII\\WebAPII.csproj|solutionrelative:webapii\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA0BA963-99D0-434E-8CF6-C83993381A71}|Entities\\Entities.csproj|c:\\users\\canan\\onedrive\\desktop\\personeltakipsistemi\\entities\\dtos\\personneldetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA0BA963-99D0-434E-8CF6-C83993381A71}|Entities\\Entities.csproj|solutionrelative:entities\\dtos\\personneldetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B945F297-43ED-4E21-8628-E9DC438A3FE9}|DataAccess\\DataAccess.csproj|c:\\users\\canan\\onedrive\\desktop\\personeltakipsistemi\\dataaccess\\concrete\\entityframework\\personneltrackingsystemcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B945F297-43ED-4E21-8628-E9DC438A3FE9}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\concrete\\entityframework\\personneltrackingsystemcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA783B75-FF1A-4CD0-8893-A8418466D7B5}|Core\\Core.csproj|c:\\users\\canan\\onedrive\\desktop\\personeltakipsistemi\\core\\dataaccess\\entityframework\\efentityrepositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA783B75-FF1A-4CD0-8893-A8418466D7B5}|Core\\Core.csproj|solutionrelative:core\\dataaccess\\entityframework\\efentityrepositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384703E3-6B30-47DF-8843-1D0E93BDC3CE}|Business\\Business.csproj|c:\\users\\canan\\onedrive\\desktop\\personeltakipsistemi\\business\\concrete\\personnelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384703E3-6B30-47DF-8843-1D0E93BDC3CE}|Business\\Business.csproj|solutionrelative:business\\concrete\\personnelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PersonnelsController.cs",
+              "DocumentMoniker": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\WebAPII\\Controllers\\PersonnelsController.cs",
+              "RelativeDocumentMoniker": "WebAPII\\Controllers\\PersonnelsController.cs",
+              "ToolTip": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\WebAPII\\Controllers\\PersonnelsController.cs",
+              "RelativeToolTip": "WebAPII\\Controllers\\PersonnelsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T08:30:08.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DepartmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\WebAPII\\Controllers\\DepartmentsController.cs",
+              "RelativeDocumentMoniker": "WebAPII\\Controllers\\DepartmentsController.cs",
+              "ToolTip": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\WebAPII\\Controllers\\DepartmentsController.cs",
+              "RelativeToolTip": "WebAPII\\Controllers\\DepartmentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T08:30:06.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PersonnelDetailDto.cs",
+              "DocumentMoniker": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Entities\\DTOs\\PersonnelDetailDto.cs",
+              "RelativeDocumentMoniker": "Entities\\DTOs\\PersonnelDetailDto.cs",
+              "ToolTip": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Entities\\DTOs\\PersonnelDetailDto.cs",
+              "RelativeToolTip": "Entities\\DTOs\\PersonnelDetailDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T08:29:46.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EfEntityRepositoryBase.cs",
+              "DocumentMoniker": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Core\\DataAccess\\EntityFramework\\EfEntityRepositoryBase.cs",
+              "RelativeDocumentMoniker": "Core\\DataAccess\\EntityFramework\\EfEntityRepositoryBase.cs",
+              "ToolTip": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Core\\DataAccess\\EntityFramework\\EfEntityRepositoryBase.cs",
+              "RelativeToolTip": "Core\\DataAccess\\EntityFramework\\EfEntityRepositoryBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T08:28:36.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PersonnelTrackingSystemContext.cs",
+              "DocumentMoniker": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\DataAccess\\Concrete\\EntityFramework\\PersonnelTrackingSystemContext.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Concrete\\EntityFramework\\PersonnelTrackingSystemContext.cs",
+              "ToolTip": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\DataAccess\\Concrete\\EntityFramework\\PersonnelTrackingSystemContext.cs",
+              "RelativeToolTip": "DataAccess\\Concrete\\EntityFramework\\PersonnelTrackingSystemContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T07:02:32.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PersonnelManager.cs",
+              "DocumentMoniker": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Business\\Concrete\\PersonnelManager.cs",
+              "RelativeDocumentMoniker": "Business\\Concrete\\PersonnelManager.cs",
+              "ToolTip": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Business\\Concrete\\PersonnelManager.cs",
+              "RelativeToolTip": "Business\\Concrete\\PersonnelManager.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:01:35.523Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
