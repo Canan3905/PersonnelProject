@@ -5727,11 +5727,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Personnel_Tracking_System\\Personnel_Tracking_System.csproj",
+      "projectUniqueName": "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\Personnel_Tracking_System\\Personnel_Tracking_System.csproj",
       "projectName": "Personnel_Tracking_System",
-      "projectPath": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Personnel_Tracking_System\\Personnel_Tracking_System.csproj",
+      "projectPath": "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\Personnel_Tracking_System\\Personnel_Tracking_System.csproj",
       "packagesPath": "C:\\Users\\canan\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Personnel_Tracking_System\\obj\\",
+      "outputPath": "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\Personnel_Tracking_System\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -5752,20 +5752,20 @@
         "net8.0-windows7.0": {
           "targetAlias": "net8.0-windows",
           "projectReferences": {
-            "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\ApiServices\\ApiServices.csproj": {
-              "projectPath": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\ApiServices\\ApiServices.csproj"
+            "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\ApiServices\\ApiServices.csproj": {
+              "projectPath": "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\ApiServices\\ApiServices.csproj"
             },
-            "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Business\\Business.csproj": {
-              "projectPath": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Business\\Business.csproj"
+            "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\Business\\Business.csproj": {
+              "projectPath": "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\Business\\Business.csproj"
             },
-            "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Core\\Core.csproj": {
-              "projectPath": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Core\\Core.csproj"
+            "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\Core\\Core.csproj": {
+              "projectPath": "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\Core\\Core.csproj"
             },
-            "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\DataAccess\\DataAccess.csproj": {
-              "projectPath": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\DataAccess\\DataAccess.csproj"
+            "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\DataAccess\\DataAccess.csproj": {
+              "projectPath": "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\DataAccess\\DataAccess.csproj"
             },
-            "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Entities\\Entities.csproj": {
-              "projectPath": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Entities\\Entities.csproj"
+            "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\Entities\\Entities.csproj": {
+              "projectPath": "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\Entities\\Entities.csproj"
             }
           }
         }

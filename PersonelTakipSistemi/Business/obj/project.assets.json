@@ -3106,11 +3106,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Business\\Business.csproj",
+      "projectUniqueName": "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\Business\\Business.csproj",
       "projectName": "Business",
-      "projectPath": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Business\\Business.csproj",
+      "projectPath": "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\Business\\Business.csproj",
       "packagesPath": "C:\\Users\\canan\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Business\\obj\\",
+      "outputPath": "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\Business\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -3131,11 +3131,11 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\DataAccess\\DataAccess.csproj": {
-              "projectPath": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\DataAccess\\DataAccess.csproj"
+            "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\DataAccess\\DataAccess.csproj": {
+              "projectPath": "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\DataAccess\\DataAccess.csproj"
             },
-            "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Entities\\Entities.csproj": {
-              "projectPath": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Entities\\Entities.csproj"
+            "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\Entities\\Entities.csproj": {
+              "projectPath": "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\Entities\\Entities.csproj"
             }
           }
         }

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "xE5FCE4U3zQ=",
+  "dgSpecHash": "ZLIP/U7/Jdg=",
   "success": true,
-  "projectFilePath": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Core\\Core.csproj",
+  "projectFilePath": "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\Core\\Core.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\canan\\.nuget\\packages\\autofac\\8.3.0\\autofac.8.3.0.nupkg.sha512",
     "C:\\Users\\canan\\.nuget\\packages\\autofac.extensions.dependencyinjection\\10.0.0\\autofac.extensions.dependencyinjection.10.0.0.nupkg.sha512",

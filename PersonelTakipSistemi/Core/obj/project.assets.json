@@ -3046,11 +3046,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Core\\Core.csproj",
+      "projectUniqueName": "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\Core\\Core.csproj",
       "projectName": "Core",
-      "projectPath": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Core\\Core.csproj",
+      "projectPath": "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\Core\\Core.csproj",
       "packagesPath": "C:\\Users\\canan\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\canan\\OneDrive\\Desktop\\PersonelTakipSistemi\\Core\\obj\\",
+      "outputPath": "C:\\Users\\canan\\OneDrive\\Documents\\GitHub\\PersonnelProject\\PersonelTakipSistemi\\Core\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
